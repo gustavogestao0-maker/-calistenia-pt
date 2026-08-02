@@ -1,14 +1,15 @@
-# Funil de Calistenia — pt-PT
+# Funil de Calistenia — pt-PT (Europa)
 
-Funil de chat (estilo Typebot) já traduzido e adaptado para Portugal, pronto pra subir na Vercel.
+Funil de chat (estilo Typebot) em pt-PT, adaptado pra rodar na Europa toda, pronto pra subir na Vercel.
 
 ## O que editar antes de publicar
 
 Abre o `config.js` e ajusta:
 
-- `linkCheckout` → o teu link real de checkout (Stripe ou outro gateway que aceite pagamentos PT)
-- `precoOferta` → já está em 19,90€
-- `precoGinasioMin` / `precoGinasioMax` → confirma se 40-50€ é a faixa real de ginásio em Portugal
+- `linkCheckout` → o teu link real de checkout (gateway que aceite pagamentos da Europa toda, não só PT)
+- `precoOferta` → já está em 6,90€
+- `precoGinasioMin` / `precoGinasioMax` → hoje está 40-50€ (referência PT); como vai rodar pra Europa toda, considera revisar pra uma faixa que sirva de média europeia
+- Pixel/tracker (Meta Ads etc.) ainda não está implementado no `index.html`/`script.js` — instala o pixel da campanha Europa (não amarrado a nenhum local específico) antes de rodar tráfego
 - `avatar`, `depoimentos[].imagem` → **troca pelas tuas próprias fotos** antes de rodar tráfego pago (as imagens que vieram no zip são só placeholder pra testares o funil, provavelmente sem licença de uso comercial)
 
 ## Como subir no GitHub + Vercel
