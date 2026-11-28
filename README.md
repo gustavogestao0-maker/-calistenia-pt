@@ -7,7 +7,7 @@ Funil de chat (estilo Typebot) em pt-PT, adaptado pra rodar na Europa toda, pron
 Abre o `config.js` e ajusta:
 
 - `linkCheckout` → o teu link real de checkout (gateway que aceite pagamentos da Europa toda, não só PT)
-- `precoOferta` → já está em 6,90€
+- `precoOferta` → já está em 9,90€
 - `precoGinasioMin` / `precoGinasioMax` → hoje está 40-50€ (referência PT); como vai rodar pra Europa toda, considera revisar pra uma faixa que sirva de média europeia
 - Pixel/tracker (Meta Ads etc.) ainda não está implementado no `index.html`/`script.js` — instala o pixel da campanha Europa (não amarrado a nenhum local específico) antes de rodar tráfego
 - `avatar`, `depoimentos[].imagem` → **troca pelas tuas próprias fotos** antes de rodar tráfego pago (as imagens que vieram no zip são só placeholder pra testares o funil, provavelmente sem licença de uso comercial)

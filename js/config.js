@@ -5,7 +5,7 @@ const CONFIG = {
   avatar: "assets/avatar.jpg",
   nomeCoach: "Coach", // aparece em nenhum lugar visível, só referência interna
 
-  precoOferta: "6,90€",
+  precoOferta: "9,90€",
   precoGinasioMin: "40",
   precoGinasioMax: "50",
   garantiaDias: 90,
