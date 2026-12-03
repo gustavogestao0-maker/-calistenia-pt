@@ -7,12 +7,12 @@ const CONFIG = {
 
   precoOferta: "9,90€",
   precoGinasioMin: "40",
-  precoGinasioMax: "50",
+  precoGinasioMax: "89",
   garantiaDias: 90,
   duracaoMeta: 4, // semanas até a "meta" no gráfico
 
   // link de checkout — troca pelo teu link real (Stripe / outro gateway que aceite PT)
-  linkCheckout: "https://SEU-CHECKOUT-AQUI.com",
+  linkCheckout: "https://pay.hotmart.com/R107211570X?checkoutMode=10",
 
   depoimentos: [
     {
